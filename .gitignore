@@ -1,0 +1,32 @@
+# compiled output
+/dist
+/build
+
+# Dependencies
+/node_modules
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Tests and coverage
+/coverage
+/.nyc_output
+
+# Nest and TypeScript caches
+*.tsbuildinfo
+nest-cli.json.*
+
+# Logs
+*.log
+logs/
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary files
+.temp/
+.tmp/
